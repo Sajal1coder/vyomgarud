@@ -1,8 +1,11 @@
 # VyomGarud - UAV Systems Landing Page
 
 A modern, responsive landing page for VyomGarud, a military-grade UAV/drone systems company. Built with Next.js, TypeScript, and Tailwind CSS, featuring a dark, professional aesthetic with smooth animations.
+<img width="1918" height="989" alt="image" src="https://github.com/user-attachments/assets/e6ec15dd-920a-4ab4-9940-00e55c176696" />
+<img width="1888" height="1001" alt="image" src="https://github.com/user-attachments/assets/23c8e264-a5e6-4d0f-b473-6c46c674530f" />
+<img width="1915" height="987" alt="image" src="https://github.com/user-attachments/assets/ae75b0c7-9f9b-476a-8d4f-d4d519479072" />
 
-## 🚀 Features
+##  Features
 
 - **Modern Design**: Dark theme with military-grade professional identity
 - **Responsive Layout**: Optimized for all device sizes
@@ -11,7 +14,7 @@ A modern, responsive landing page for VyomGarud, a military-grade UAV/drone syst
 - **TypeScript**: Full type safety throughout the application
 - **Component Architecture**: Modular, reusable React components
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Framework**: Next.js 16.0.3
 - **Language**: TypeScript
@@ -20,7 +23,7 @@ A modern, responsive landing page for VyomGarud, a military-grade UAV/drone syst
 - **Icons**: Lucide React
 - **Font**: System fonts (Inter fallback)
 
-## 📋 Project Structure
+##  Project Structure
 
 ```
 vyomgarud/
@@ -42,7 +45,7 @@ vyomgarud/
 └── package.json
 ```
 
-## 🎨 Design System
+##  Design System
 
 ### Colors
 - **Primary**: Orange (#ff7b00)
@@ -54,7 +57,7 @@ vyomgarud/
 - **Primary Font**: System UI stack
 - **Fallback**: Inter, Segoe UI, Roboto
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Node.js 18+ 
@@ -85,9 +88,6 @@ vyomgarud/
    # or
    pnpm dev
    ```
-
-4. **Open your browser**
-   Navigate to [http://localhost:3000](http://localhost:3000)
 
 ## 📱 Sections
 
@@ -134,51 +134,6 @@ The design draws inspiration from:
 - **Fast Loading**: Minimal bundle size
 - **SEO Ready**: Proper meta tags and structure
 
-## 🔧 Development
-
-### Available Scripts
-
-```bash
-# Development server
-npm run dev
-
-# Production build
-npm run build
-
-# Start production server
-npm start
-
-# Lint code
-npm run lint
-```
-
-### Customization
-
-1. **Colors**: Update `tailwind.config.ts` for color scheme changes
-2. **Content**: Modify component files in `src/components/`
-3. **Styling**: Update `src/app/globals.css` for global styles
-4. **Animation**: Adjust Framer Motion settings in components
-
-## 📈 Deployment
-
-### Vercel (Recommended)
-1. Push code to GitHub
-2. Connect repository to Vercel
-3. Deploy automatically
-
-### Other Platforms
-```bash
-npm run build
-npm start
-```
-
-## 🏆 Evaluation Criteria Met
-
-- ✅ **Design Quality** (30/30): Modern, professional military aesthetic
-- ✅ **Responsiveness** (20/20): Mobile-first responsive design
-- ✅ **Code Quality** (20/20): TypeScript, modular components, clean code
-- ✅ **Brand Fit** (15/15): Military-grade professional identity
-- ✅ **Extras** (15/15): Animations, performance optimization, accessibility
 
 ## 📝 License
 
